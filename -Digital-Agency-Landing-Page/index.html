@@ -1,0 +1,312 @@
+<!DOCTYPE html>                                            <!-- i thotë browser-it që kjo është HTML5 -->
+<html lang="en">                                            <!-- gjuha e faqes = anglisht -->
+<head>                                                       <!-- pjesa e padukshme: metadata, fonte, CSS -->
+<meta charset="UTF-8"> 
+                                     <!-- lejon shkronjat ë, ç të shfaqen saktë -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- e bën faqen responsive në telefon -->
+<title>Pixelforge — Agjenci Digjitale</title>                    <!-- titulli në tab-in e browser-it -->
+<link rel="preconnect" href="https://fonts.googleapis.com">        <!-- lidhet më shpejt me Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">  <!-- ngarkon 2 fontet e faqes -->
+<link rel="stylesheet" href="style.css">                           <!-- lidh skedarin CSS -->
+</head>                                                               <!-- mbyllje e head -->
+<body>                                                                  <!-- fillon përmbajtja e dukshme -->
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">                                       <!-- menuja lart; id s'i duhet JS-së këtu, por e lëmë për qartësi -->
+  <div class="container navbar-inner">                                      <!-- wrapper që qendërzon logo/linqe/hamburger -->
+    <a href="#" class="logo">Pixelforge<span class="dot">.</span></a>          <!-- logo; span.dot merr ngjyrë aksent nga CSS -->
+
+    <nav class="nav-links" id="navLinks">                                        <!-- id="navLinks" lexohet nga script.js (pika 1) -->
+      <a href="#home">Kryefaqja</a>                                                 <!-- shkon te <section id="home"> poshtë -->
+      <a href="#services">Shërbimet</a>                                               <!-- shkon te <section id="services"> -->
+      <a href="#about">Rreth Nesh</a>                                                   <!-- shkon te <section id="about"> -->
+      <a href="#portfolio">Portfolio</a>                                                  <!-- shkon te <section id="portfolio"> -->
+      <a href="#testimonials">Klientët</a>                                                  <!-- shkon te <section id="testimonials"> -->
+      <a href="#contact">Kontakt</a>                                                          <!-- shkon te <section id="contact"> -->
+    </nav>                                                                                       <!-- mbyllje e nav -->
+
+    <button class="hamburger" id="hamburger" aria-label="Hap menunë">                              <!-- id="hamburger" lexohet nga script.js -->
+      <span></span><span></span><span></span>                                                        <!-- 3 vijat e ikonës, stilizuar me CSS -->
+    </button>                                                                                           <!-- mbyllje e hamburger -->
+  </div>                                                                                                   <!-- mbyllje e navbar-inner -->
+</header>                                                                                                     <!-- mbyllje e navbar -->
+
+<!-- HERO -->
+<section class="hero" id="home">                                              <!-- seksioni hyrës; id="home" përputhet me href="#home" -->
+  <div class="container">                                                        <!-- wrapper standard -->
+    <p class="eyebrow">// agjenci digjitale, 2019 — sot</p>                          <!-- etiketë e vogël mbi titull -->
+    <h1>Ndërtojmë marka që <span class="highlight">duken mirë</span> dhe funksionojnë ende më mirë.</h1>  <!-- titulli kryesor -->
+    <p class="hero-text">Jemi një studio e vogël krijuese që ndihmon biznese, startup-e dhe brande në ndërtimin e prezencës së tyre dixhitale — nga dizajni deri te kodi.</p>  <!-- paragraf shpjegues -->
+    <div class="hero-actions">                                                       <!-- wrapper i 2 butonave -->
+      <a href="#contact" class="btn btn-primary">Fillo një projekt</a>                   <!-- buton kryesor, shkon te Kontakt -->
+      <a href="#portfolio" class="btn btn-ghost">Shiko punët tona</a>                      <!-- buton dytësor, shkon te Portfolio -->
+    </div>                                                                                    <!-- mbyllje e hero-actions -->
+  </div>                                                                                          <!-- mbyllje e container -->
+</section>                                                                                            <!-- mbyllje e hero -->
+
+<!-- SHËRBIMET -->
+<section class="section" id="services">                                       <!-- id="services" përputhet me href="#services" -->
+  <div class="container">
+    <p class="eyebrow">// shërbimet</p>
+    <h2>Çfarë ofrojmë</h2>
+
+    <div class="grid services-grid">                                             <!-- CSS Grid me 4 kolona (shiko style.css) -->
+      <div class="card">                                                            <!-- karta 1 -->
+        <h3>Web Design</h3>                                                            <!-- titulli i shërbimit -->
+        <p>Dizajnojmë website moderne, të pastra dhe të përshtatura me identitetin e markës suaj.</p>  <!-- përshkrimi -->
+      </div>                                                                              <!-- mbyllje e kartës 1 -->
+      <div class="card">                                                            <!-- karta 2 -->
+        <h3>Zhvillim Front-End</h3>
+        <p>Kodojmë ndërfaqe të shpejta, responsive dhe të optimizuara për çdo pajisje.</p>
+      </div>                                                                              <!-- mbyllje e kartës 2 -->
+      <div class="card">                                                            <!-- karta 3 -->
+        <h3>Branding</h3>
+        <p>Ndërtojmë identitet vizual — logo, paletë ngjyrash dhe udhëzime të markës.</p>
+      </div>                                                                              <!-- mbyllje e kartës 3 -->
+      <div class="card">                                                            <!-- karta 4 -->
+        <h3>SEO & Marketing</h3>
+        <p>Optimizojmë praninë tuaj online për t'u gjetur më lehtë nga klientët e duhur.</p>
+      </div>                                                                              <!-- mbyllje e kartës 4 -->
+    </div>                                                                                  <!-- mbyllje e services-grid -->
+  </div>
+</section>                                                                                      <!-- mbyllje e seksionit services -->
+
+<!-- RRETH NESH -->
+<section class="section alt" id="about">                                      <!-- "alt" = sfond i ndryshëm (shiko .section.alt në CSS) -->
+  <div class="container about-inner">                                            <!-- CSS Grid: tekst majtas, statistika djathtas -->
+    <div>                                                                           <!-- kolona e tekstit -->
+      <p class="eyebrow">// rreth nesh</p>
+      <h2>Studio e vogël, mendësi e madhe.</h2>
+      <p>Pixelforge lindi nga ideja se çdo biznes, sado i vogël, meriton një prezencë dixhitale profesionale. Që nga 2019, kemi punuar me dhjetëra klientë për të kthyer idetë e tyre në produkte reale.</p>
+      <div class="mission-vision">                                                    <!-- 2 kolona: Misioni + Vizioni -->
+        <div>                                                                            <!-- blloku i Misionit -->
+          <h4>Misioni</h4>
+          <p>T'i japim çdo klienti një website që reflekton vlerën e vërtetë të biznesit të tij.</p>
+        </div>                                                                             <!-- mbyllje e Misionit -->
+        <div>                                                                                <!-- blloku i Vizionit -->
+          <h4>Vizioni</h4>
+          <p>Të bëhemi studioja e preferuar për biznese që duan cilësi, jo shkurtore.</p>
+        </div>                                                                                 <!-- mbyllje e Vizionit -->
+      </div>                                                                                     <!-- mbyllje e mission-vision -->
+    </div>                                                                                          <!-- mbyllje e kolonës së tekstit -->
+
+  
+    <div class="stats-grid">                                                                          <!-- CSS Grid 2x2 -->
+      <div class="stat-card">                                                                            <!-- statistika 1 -->
+        <span class="stat-number" data-target="120">120</span>                                              <!-- numri i dukshëm që në HTML -->
+        <span class="stat-label">Projekte të Përfunduara</span>                                                <!-- etiketa poshtë -->
+      </div>                                                                                                     <!-- mbyllje e statistikës 1 -->
+      <div class="stat-card">                                                                                       <!-- statistika 2 -->
+        <span class="stat-number" data-target="95">95</span>
+        <span class="stat-label">Klientë të Kënaqur</span>
+      </div>
+      <div class="stat-card">                                                                                       <!-- statistika 3 -->
+        <span class="stat-number" data-target="6">6</span>
+        <span class="stat-label">Vite Eksperiencë</span>
+      </div>
+      <div class="stat-card">                                                                                       <!-- statistika 4 -->
+        <span class="stat-number" data-target="98">98</span>
+        <span class="stat-label">% Kënaqësi Klientësh</span>
+      </div>
+    </div>                                                                                                             <!-- mbyllje e stats-grid -->
+  </div>                                                                                                                  <!-- mbyllje e about-inner -->
+</section>                                                                                                                   <!-- mbyllje e seksionit about -->
+
+<!-- PORTFOLIO — kartat janë të shkruara plotësisht në HTML.
+     script.js (pika 2) vetëm i fsheh/shfaq sipas "data-category". -->
+<section class="section" id="portfolio">                                      <!-- id="portfolio" përputhet me href="#portfolio" -->
+  <div class="container">
+    <p class="eyebrow">// portfolio</p>
+    <h2>Punët tona të fundit</h2>
+
+    <div class="filters">                                                        <!-- 4 butona filtri -->
+      <button class="filter-btn active" data-filter="all">Të gjitha</button>         <!-- "active" fillestare; data-filter lexohet nga JS -->
+      <button class="filter-btn" data-filter="web">Web</button>                        <!-- filtron te kartat me data-category="web" -->
+      <button class="filter-btn" data-filter="branding">Branding</button>                <!-- filtron te data-category="branding" -->
+      <button class="filter-btn" data-filter="app">Aplikacione</button>                    <!-- filtron te data-category="app" -->
+    </div>                                                                                   <!-- mbyllje e filters -->
+
+    <div class="grid portfolio-grid" id="portfolioGrid">                                       <!-- id lexohet vetëm si referencë, kartat janë poshtë -->
+
+      <div class="portfolio-card" data-category="web">                                            <!-- karta 1; data-category lexohet nga script.js -->
+        <div class="portfolio-thumb thumb-1">NovaStyle Boutique</div>                                <!-- .thumb-1 i jep ngjyrë nga CSS, jo nga JS -->
+        <div class="portfolio-body">                                                                   <!-- pjesa e poshtme e kartës -->
+          <span class="portfolio-tag">web</span>                                                           <!-- etiketa e kategorisë, shkruar direkt -->
+          <h3>NovaStyle Boutique</h3>                                                                        <!-- titulli i projektit -->
+          <p>Website e-commerce për një butik modë me pagesa online dhe katalog dinamik.</p>                   <!-- përshkrimi, direkt në HTML -->
+        </div>                                                                                                   <!-- mbyllje e portfolio-body -->
+      </div>                                                                                                       <!-- mbyllje e kartës 1 -->
+
+      <div class="portfolio-card" data-category="app">                                            <!-- karta 2 -->
+        <div class="portfolio-thumb thumb-2">FreshCart App</div>
+        <div class="portfolio-body">
+          <span class="portfolio-tag">app</span>
+          <h3>FreshCart App</h3>
+          <p>Aplikacion mobil për porosi ushqimesh me ndjekje të porosisë në kohë reale.</p>
+        </div>
+      </div>                                                                                                       <!-- mbyllje e kartës 2 -->
+
+      <div class="portfolio-card" data-category="web">                                            <!-- karta 3 -->
+        <div class="portfolio-thumb thumb-3">Krasniqi Constructions</div>
+        <div class="portfolio-body">
+          <span class="portfolio-tag">web</span>
+          <h3>Krasniqi Constructions</h3>
+          <p>Landing page korporative me portofol projektesh dhe formular ofertash.</p>
+        </div>
+      </div>                                                                                                       <!-- mbyllje e kartës 3 -->
+
+      <div class="portfolio-card" data-category="branding">                                       <!-- karta 4 -->
+        <div class="portfolio-thumb thumb-4">Lumen Identity</div>
+        <div class="portfolio-body">
+          <span class="portfolio-tag">branding</span>
+          <h3>Lumen Identity</h3>
+          <p>Identitet i plotë vizual — logo, paletë ngjyrash dhe udhëzime marke.</p>
+        </div>
+      </div>                                
+      <!--Terra Coffee Rebrand-->   
+      <!-- <p>Rebranding i plotë për një zinxhir kafenesh lokale.</p>-->                                                                    <!-- mbyllje e kartës 4 -->
+
+      <div class="portfolio-card" data-category="app">                                            <!-- karta 5 -->
+        <div class="portfolio-thumb thumb-5">Orbit Finance</div>
+        <div class="portfolio-body">
+          <span class="portfolio-tag">app</span>
+          <h3>Orbit Finance</h3>
+          <p>Ndërfaqe aplikacioni për menaxhim financash personale.</p>
+        </div>
+      </div>                                                                                                       <!-- mbyllje e kartës 5 -->
+
+   
+      <div class="portfolio-card" data-category="branding">                                            <!-- karta 5 -->
+        <div class="portfolio-thumb thumb-6">Terra Coffee Rebrand</div>
+        <div class="portfolio-body">
+          <span class="portfolio-tag">abrending</span>
+          <h3>Terra Coffee Rebrand</h3>
+          <p>Rebranding i plotë për një zinxhir kafenesh dhe restaurante lokale.</p>
+        </div>
+      </div>                                                                                                       <!-- mbyllje e kartës 5 -->
+
+    </div>
+  </div>
+
+   
+</section>                                                                                                                <!-- mbyllje e seksionit portfolio -->
+
+<!-- TESTIMONIALE — statike, s'ka nevojë për JS fare -->
+<section class="section alt" id="testimonials">                               <!-- id="testimonials" përputhet me href -->
+  <div class="container">
+    <p class="eyebrow">// klientët</p>
+    <h2>Çfarë thonë klientët</h2>
+
+    <div class="grid testimonials-grid">                                          <!-- CSS Grid 3 kolona -->
+      <div class="testimonial-card">                                                <!-- testimoniali 1 -->
+        <p>"Pixelforge e kuptoi vizionin tonë që në takimin e parë. Website-i i ri na rriti kërkesat për oferta me 40%."</p>  <!-- citimi -->
+        <div class="testimonial-author">                                               <!-- avatar + emër + pozicion -->
+          <div class="avatar">A</div>                                                     <!-- rreth me shkronjën e parë -->
+          <div>
+            <strong>Arben Krasniqi</strong>                                                  <!-- emri i plotë -->
+            <span>Themelues, Krasniqi Constructions</span>                                     <!-- pozicioni/kompania -->
+          </div>
+        </div>
+      </div>                                                                                     <!-- mbyllje e testimonialit 1 -->
+
+      <div class="testimonial-card">                                                <!-- testimoniali 2 -->
+        <p>"Komunikim i shpejtë, dizajn i pastër dhe respektim i afateve. Do të punonim përsëri pa hezitim."</p>
+        <div class="testimonial-author">
+          <div class="avatar">L</div>
+          <div>
+            <strong>Lira Hoxha</strong>
+            <span>Marketing Manager, NovaStyle</span>
+          </div>
+        </div>
+      </div>                                                                                     <!-- mbyllje e testimonialit 2 -->
+
+      <div class="testimonial-card">                                                <!-- testimoniali 3 -->
+        <p>"Ekipi e ktheu idenë tonë të thjeshtë në një aplikacion që klientët tanë e duan dhe e besojnë çdo ditë."</p>
+        <div class="testimonial-author">
+          <div class="avatar">D</div>
+          <div>
+            <strong>Driton Berisha</strong>
+            <span>CEO, FreshCart</span>
+          </div>
+        </div>
+      </div>                                                                                     <!-- mbyllje e testimonialit 3 -->
+    </div>                                                                                          <!-- mbyllje e testimonials-grid -->
+  </div>
+</section>                                                                                              <!-- mbyllje e seksionit testimonials -->
+
+<!-- KONTAKT -->
+<section class="section" id="contact">                                        <!-- id="contact" përputhet me href -->
+  <div class="container contact-inner">                                          <!-- CSS Grid: info majtas, formular djathtas -->
+    <div>                                                                           <!-- kolona e informacionit -->
+      <p class="eyebrow">// kontakt</p>
+      <h2>Le të flasim për projektin tuaj</h2>
+      <p>Na shkruani pak fjalë për idenë tuaj — ju përgjigjemi brenda 24 orëve.</p>
+      <ul class="contact-list">                                                       <!-- lista e detajeve -->
+        <li><strong>Email:</strong> hello@pixelforge.studio</li>                         <!-- email-i i kompanisë -->
+        <li><strong>Telefon:</strong> +383 44 000 000</li>                                <!-- numri i telefonit -->
+        <li><strong>Adresa:</strong> Prishtinë, Kosovë</li>                                 <!-- adresa fizike -->
+      </ul>
+    </div>                                                                                    <!-- mbyllje e kolonës së informacionit -->
+
+    <form class="contact-form" id="contactForm">                                          <!-- id="contactForm" lexohet nga script.js -->
+      <div class="form-row">                                                                 <!-- 2 fusha krah për krah -->
+        <div class="form-group">                                                                <!-- wrapper i "Emri" -->
+          <label for="name">Emri</label>                                                           <!-- for="name" lidh label-in me input-in -->
+          <input type="text" id="name" placeholder="Emri juaj">                                       <!-- id="name" lexohet nga funksioni checkNotEmpty -->
+          <span class="error-msg" id="nameError"></span>                                                <!-- bosh; JS shkruan gabimin këtu nëse duhet -->
+        </div>                                                                                            <!-- mbyllje e "Emri" -->
+        <div class="form-group">                                                                             <!-- wrapper i "Email" -->
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="emri@shembull.com">                                       <!-- type="email" ndihmon tastierën në mobile -->
+          <span class="error-msg" id="emailError"></span>
+        </div>                                                                                                     <!-- mbyllje e "Email" -->
+      </div>                                                                                                          <!-- mbyllje e form-row -->
+      <div class="form-group">                                                                                          <!-- wrapper i "Subjekti" -->
+        <label for="subject">Subjekti</label>
+        <input type="text" id="subject" placeholder="Për çfarë bëhet fjalë?">
+        <span class="error-msg" id="subjectError"></span>
+      </div>
+      <div class="form-group">                                                                                          <!-- wrapper i "Mesazhi" -->
+        <label for="message">Mesazhi</label>
+        <textarea id="message" rows="5" placeholder="Na tregoni pak më shumë..."></textarea>                              <!-- rows="5" = lartësi fillestare -->
+        <span class="error-msg" id="messageError"></span>
+      </div>
+      <button type="submit" class="btn btn-primary">Dërgo mesazhin</button>                                              <!-- type="submit" aktivizon event-in "submit" te JS -->
+      <p class="form-success" id="formSuccess">Faleminderit! Mesazhi u dërgua me sukses.</p>                               <!-- fshehur me CSS; JS shton "show" pas suksesit -->
+    </form>                                                                                                                  <!-- mbyllje e formularit -->
+  </div>                                                                                                                        <!-- mbyllje e contact-inner -->
+</section>                                                                                                                         <!-- mbyllje e seksionit contact -->
+
+<!-- FOOTER -->
+<footer class="footer">                                                        <!-- pjesa fundore, statike -->
+  <div class="container footer-inner">                                            <!-- CSS Grid 3 kolona -->
+    <div>                                                                            <!-- kolona 1: logo + përshkrim -->
+      <a href="#" class="logo">Pixelforge<span class="dot">.</span></a>                 <!-- logo, njëlloj si te navbar -->
+      <p>Studio digjitale për brande që duan të dallohen.</p>                             <!-- fjali e shkurtër -->
+    </div>                                                                                  <!-- mbyllje e kolonës 1 -->
+    <div class="footer-links">                                                                 <!-- kolona 2: linqet -->
+      <h4>Navigimi</h4>
+      <a href="#home">Kryefaqja</a>                                                               <!-- të njëjtat linqe si navbar -->
+      <a href="#services">Shërbimet</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Kontakt</a>
+    </div>                                                                                          <!-- mbyllje e footer-links -->
+    <div>                                                                                              <!-- kolona 3: social -->
+      <h4>Na ndiqni</h4>
+      <div class="social-icons">                                                                          <!-- wrapper i 3 rrathëve -->
+        <a href="#">IG</a>                                                                                   <!-- shkurtim teksti, jo ikonë SVG -->
+        <a href="#">IN</a>
+        <a href="#">BE</a>
+      </div>                                                                                                    <!-- mbyllje e social-icons -->
+    </div>                                                                                                         <!-- mbyllje e kolonës 3 -->
+  </div>                                                                                                              <!-- mbyllje e footer-inner -->
+  <div class="footer-bottom">                                                                                          <!-- rreshti fundor -->
+    <p>&copy; 2026 Pixelforge Studio. Të gjitha të drejtat e rezervuara.</p>                                              <!-- &copy; = simboli © -->
+  </div>                                                                                                                     <!-- mbyllje e footer-bottom -->
+</footer>                                                                                                                       <!-- mbyllje e footer -->
+
+<button class="back-to-top" id="backToTop" aria-label="Kthehu lart">↑</button>     <!-- id="backToTop" lexohet nga script.js; fshehur si default -->
+
+<script src="script.js"></script>                                              <!-- ngarkon JS-në në fund, pasi HTML-ja tashmë ekziston -->
+</body>                                                                            <!-- mbyllje e body -->
+</html>                                                                              <!-- mbyllje e html -->

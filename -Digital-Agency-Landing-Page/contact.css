@@ -1,0 +1,311 @@
+/* ============================================================
+   contact.css - Stilet shtesë vetëm për faqen e Kontaktit
+   Përdor të njëjtat variabla (--primary, --bg, etj.) nga style.css
+   ============================================================ */
+
+/* ==============================
+   NAV LINK AKTIV
+   ============================== */
+.nav-links a.active {
+  color: var(--primary);
+  background: rgba(99,102,241,0.08);
+  /* Tregon vizualisht se jemi te faqja Contact */
+}
+
+/* ==============================
+   PAGE HEADER
+   Kreu i faqes - zëvendëson hero-in
+   ============================== */
+.page-header {
+  background: linear-gradient(135deg, var(--primary) 0%, #8b5cf6 100%);
+  /* Gradient i njëjtë me Statistics section */
+  color: white;
+  text-align: center;
+  padding: 150px 24px 70px;
+  /* 150px sipër - hapësi për navbar-in fiksuar */
+}
+
+.page-header-content h1 {
+  font-size: 2.6rem;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.page-header-content p {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 20px;
+}
+
+/* Breadcrumb - navigimi "Home > Contact" */
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.breadcrumb a {
+  color: rgba(255,255,255,0.75);
+  transition: color var(--tr);
+}
+
+.breadcrumb a:hover {
+  color: white;
+}
+
+.breadcrumb i {
+  font-size: 0.65rem;
+}
+
+.breadcrumb span {
+  color: white;
+  font-weight: 600;
+  /* Faqja aktuale - e theksuar */
+}
+
+/* ==============================
+   CONTACT PAGE - Info + Forma
+   ============================== */
+.contact-page {
+  padding: 80px 24px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  /* Forma pak më e gjerë se info-ja */
+  gap: 60px;
+  align-items: start;
+}
+
+/* KOLONA E INFO-S */
+.contact-page-info .label {
+  margin-bottom: 12px;
+}
+
+.contact-page-info h2 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.contact-page-info > p {
+  color: var(--text-soft);
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* Çdo kartelë informacioni (adresa, telefoni, etj) */
+.info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 26px;
+}
+
+.info-icon {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  /* min-width - garanton që ikona nuk tkurret */
+  background: rgba(99,102,241,0.1);
+  color: var(--primary);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.info-item h3 {
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.info-item p {
+  font-size: 0.875rem;
+  color: var(--text-soft);
+}
+
+.info-item a {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+/* Rrjetet sociale brenda info-s */
+.info-social {
+  margin-top: 34px;
+}
+
+.info-social h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+/* KOLONA E FORMËS */
+.contact-page-form {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px;
+}
+
+.contact-page-form h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.form-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-soft);
+  margin-bottom: 26px;
+}
+
+/* Dy fusha radhitur (Emri + Email) */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Butoni në gjerësi të plotë */
+.btn-full {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* ==============================
+   FAQ SECTION - Accordion
+   ============================== */
+.faq {
+  padding: 0 24px 90px;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Kutia e çdo pyetjeje */
+.faq-item {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  /* overflow:hidden - mban përgjigjen brenda kufijve kur mbyllet */
+}
+
+/* Butoni i pyetjes */
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 18px 22px;
+  background: none;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  transition: color var(--tr);
+}
+
+.faq-question:hover {
+  color: var(--primary);
+}
+
+/* Kur pyetja është e hapur (JS shton 'open') */
+.faq-question.open {
+  color: var(--primary);
+}
+
+.faq-question i {
+  color: var(--primary);
+  flex-shrink: 0;
+  transition: transform var(--tr);
+}
+
+/* Ikona + rrotullohet në × kur hapet */
+.faq-question.open i {
+  transform: rotate(45deg);
+}
+
+/* Përgjigja - fshehur me max-height: 0 */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  /* Animacioni "accordion" - zgjerohet/tkurret butë */
+}
+
+.faq-answer p {
+  padding: 0 22px 20px;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+/* Kur përgjigja është e hapur */
+.faq-answer.open {
+  max-height: 200px;
+  /* Mjaftueshëm e madhe për tekstin */
+}
+
+/* ==============================
+   RESPONSIVE - TABLET (1024px)
+   ============================== */
+@media (max-width: 1024px) {
+
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+    /* Info dhe Forma njëra mbi tjetrën */
+  }
+
+}
+
+/* ==============================
+   RESPONSIVE - MOBILE (768px)
+   ============================== */
+@media (max-width: 768px) {
+
+  .page-header {
+    padding: 130px 16px 50px;
+  }
+
+  .page-header-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-page {
+    padding: 50px 16px;
+  }
+
+  .contact-page-form {
+    padding: 26px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    /* Emri dhe Email njëri mbi tjetrin në mobile */
+  }
+
+  .faq {
+    padding: 0 16px 60px;
+  }
+
+}

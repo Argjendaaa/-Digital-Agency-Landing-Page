@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<!-- Faqja e Kontaktit - ndodhet brenda dosjes pages/ -->
+<html lang="sq">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakti | PixelForge Agency</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- ../css/ - sepse jemi brenda pages/ dhe duhet të dalim një nivel lart -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <!-- contact.css - stilet shtesë vetëm për këtë faqe, e mbajmë në të njëjtën dosje -->
+</head>
+
+<body>
+
+<!-- ==============================
+     NAVBAR (i njëjtë me index.html)
+     ============================== -->
+<nav class="navbar" id="navbar">
+
+  <div class="nav-logo">
+    <i class="fas fa-cube"></i>
+    <span>Pixel<strong>Forge</strong></span>
+  </div>
+
+  <ul class="nav-links" id="navLinks">
+    <!-- ../index.html#... - kthehu te kryefaqja dhe shko te seksioni -->
+    <li><a href="../index.html#hero">Home</a></li>
+    <li><a href="../index.html#services">Services</a></li>
+    <li><a href="../index.html#portfolio">Portfolio</a></li>
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <!-- class="active" - tregon faqen ku jemi tani -->
+  </ul>
+
+  <div class="nav-right">
+    <button id="darkBtn" onclick="toggleDark()" title="Dark Mode">
+      <i class="fas fa-moon"></i>
+    </button>
+    <a href="contact.html" class="btn-primary">Get Started</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+</nav>
+<!-- Fund Navbar -->
+
+
+<!-- ==============================
+     PAGE HEADER - Kreu i faqes së kontaktit
+     Zëvendëson hero-in e kryefaqes
+     ============================== -->
+<section class="page-header">
+
+  <div class="page-header-content">
+    <h1>Na Kontaktoni</h1>
+    <p>Kemi idea të madhe? Le ta diskutojmë bashkë!</p>
+
+    <!-- Breadcrumb - tregon ku jemi -->
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <i class="fas fa-chevron-right"></i>
+      <span>Contact</span>
+      <!-- span pa link - faqja aktuale nuk klikohet -->
+    </div>
+  </div>
+
+</section>
+<!-- Fund Page Header -->
+
+
+<!-- ==============================
+     CONTACT MAIN SECTION
+     Info kontakti + Forma
+     ============================== -->
+<section class="contact-page" id="contactPage">
+
+  <div class="contact-page-grid">
+
+    <!-- KOLONA E MAJTË: INFORMACIONI -->
+    <div class="contact-page-info">
+
+      <span class="label">Kontakti</span>
+      <h2>Le të Fillojmë!</h2>
+      <p>Plotësoni formularin ose na kontaktoni direkt. Ekipi ynë do t'ju kthejë përgjigje brenda 24 orëve.</p>
+
+      <!-- KARTELA: VENDNDODHJA -->
+      <div class="info-item">
+        <div class="info-icon">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <div>
+          <h3>Adresa</h3>
+          <p>Rr. Bill Clinton 12, 10000 Prishtinë, Kosovë</p>
+        </div>
+      </div>
+
+      <!-- KARTELA: TELEFONI -->
+      <div class="info-item">
+        <div class="info-icon">
+          <i class="fas fa-phone"></i>
+        </div>
+        <div>
+          <h3>Telefoni</h3>
+          <p><a href="tel:+38344000000">+383 44 000 000</a></p>
+        </div>
+      </div>
+
+      <!-- KARTELA: EMAIL -->
+      <div class="info-item">
+        <div class="info-icon">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:info@pixelforge.com">info@pixelforge.com</a></p>
+        </div>
+      </div>
+
+      <!-- KARTELA: ORARI -->
+      <div class="info-item">
+        <div class="info-icon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <div>
+          <h3>Orari</h3>
+          <p>E Hënë - E Premte: 09:00 - 18:00</p>
+        </div>
+      </div>
+
+      <!-- RRJETET SOCIALE -->
+      <div class="info-social">
+        <h3>Na Ndiqni</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <!-- Fund contact-page-info -->
+
+
+    <!-- KOLONA E DJATHTË: FORMA -->
+    <div class="contact-page-form">
+
+      <h2>Dërgo Mesazh</h2>
+      <p class="form-subtitle">Plotësoni formularin dhe ne do t'ju kontaktojmë sa më shpejt.</p>
+
+      <!-- EMRI + EMAIL bashkë -->
+      <div class="form-row">
+
+        <div class="form-group">
+          <label for="cname">Emri</label>
+          <input type="text" id="cname" placeholder="Emri juaj i plotë">
+        </div>
+
+        <div class="form-group">
+          <label for="cemail">Email</label>
+          <input type="email" id="cemail" placeholder="email@juaj.com">
+          <!-- type="email" - tastatura/validimi i shfletuesit -->
+        </div>
+
+      </div>
+
+      <!-- SUBJEKTI -->
+      <div class="form-group">
+        <label for="csubject">Subjekti</label>
+        <input type="text" id="csubject" placeholder="Subjekti i mesazhit">
+      </div>
+
+      <!-- MESAZHI -->
+      <div class="form-group">
+        <label for="cmessage">Mesazhi</label>
+        <textarea id="cmessage" rows="6" placeholder="Shkruani mesazhin tuaj..."></textarea>
+      </div>
+
+      <!-- BUTONI DËRGO -->
+      <button class="btn-primary btn-full" onclick="submitContactPageForm()">
+        <i class="fas fa-paper-plane"></i> Dërgo Mesazhin
+      </button>
+
+    </div>
+    <!-- Fund contact-page-form -->
+
+  </div>
+  <!-- Fund contact-page-grid -->
+
+</section>
+<!-- Fund Contact Main -->
+
+
+<!-- ==============================
+     FAQ SECTION
+     Pyetjet e shpeshta - accordion
+     ============================== -->
+<section class="faq" id="faq">
+
+  <div class="section-header">
+    <span class="label">FAQ</span>
+    <h2>Pyetjet e Shpeshta</h2>
+    <p>Përgjigje për pyetjet që na bëhen më shpesh.</p>
+  </div>
+
+  <div class="faq-list">
+
+    <!-- Pyetja 1 -->
+    <div class="faq-item">
+      <!-- onclick="toggleFaq(this)" - this = elementi i klikuar -->
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Sa kohë merr krijimi i një faqe?
+        <i class="fas fa-plus"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Varet nga kompleksiteti i projektit. Një faqe prezantuese merr 2-4 javë, ndërsa projektet më komplekse si dyqanet online mund të marrin 2-4 muaj.</p>
+      </div>
+    </div>
+
+    <!-- Pyetja 2 -->
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Sa kushton një faqe interneti?
+        <i class="fas fa-plus"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Çmimi varet nga kërkesat tuaja. Faqet prezantuese fillojnë nga €500, ndërsa dyqanet online nga €1,500. Ofrojmë konsultim falas për çdo projekt.</p>
+      </div>
+    </div>
+
+    <!-- Pyetja 3 -->
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        A ofroni mirëmbajtje pas lançimit?
+        <i class="fas fa-plus"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Po! Ofrojmë paketa mirëmbajtjeje mujore që përfshijnë përditësime, backup dhe ndryshime të vogla. Gjithashtu kemi garanci 6-mujore standarde.</p>
+      </div>
+    </div>
+
+    <!-- Pyetja 4 -->
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Si funksionon procesi i punës?
+        <i class="fas fa-plus"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Konsultim falas → Propozim → Dizajn → Zhvillim → Testim → Lançim → Mbështetje. Ju mbajmë të informuar në çdo hap.</p>
+      </div>
+    </div>
+
+  </div>
+  <!-- Fund faq-list -->
+
+</section>
+<!-- Fund FAQ -->
+
+
+<!-- ==============================
+     FOOTER (i njëjtë me index.html)
+     ============================== -->
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <div class="footer-col">
+      <div class="footer-logo">
+        <i class="fas fa-cube"></i>
+        <span>Pixel<strong>Forge</strong></span>
+      </div>
+      <p>Agjencia juaj e besuar dixhitale. Ndërtojmë faqe interneti profesionale.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="../index.html#hero">Home</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#portfolio">Portfolio</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shërbimet</h4>
+      <ul>
+        <li><a href="#">Web Design</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">UI/UX Design</a></li>
+        <li><a href="#">SEO</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Kontakti</h4>
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> Prishtinë, Kosovë</li>
+        <li><i class="fas fa-phone"></i> +383 44 000 000</li>
+        <li><i class="fas fa-envelope"></i> info@pixelforge.com</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> PixelForge Agency. Të gjitha të drejtat e rezervuara.</p>
+  </div>
+
+</footer>
+<!-- Fund Footer -->
+
+
+<!-- Butoni scroll-to-top -->
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()" title="Kthehu lart">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<!-- ==============================
+     JAVASCRIPT
+     ============================== -->
+<!-- ../script.js - skripti kryesor (navbar, dark mode, scroll-top) -->
+<script src="script.js"></script>
+<!-- contact.js - funksionet vetëm për këtë faqe (forma, faq accordion) -->
+<script src="contact.js"></script>
+
+</body>
+</html>
